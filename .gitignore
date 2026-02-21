@@ -1,0 +1,8 @@
+# Ignore everything
+*
+
+# Allow these files
+!.gitignore
+!LICENSE
+!README.md
+!screenshot.jpg
